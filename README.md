@@ -28,6 +28,7 @@ gcloud auth login
 Initialize Terraform and provision the Kubernetes cluster.
 
 ```bash
+cd infra
 terraform init
 terraform plan -var-file=<cpu-large|cpu-small|gpu>.tfvars
 terraform apply -var-file=<cpu-large|cpu-small|gpu>.tfvars
