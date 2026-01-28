@@ -1,0 +1,13 @@
+project_id     = ""
+cluster_name   = ""
+region         = "us-east1"
+zone           = "us-east1-d"
+environment    = "production"
+node_count     = 2
+min_node_count = 2
+max_node_count = 2
+disk_size_gb   = 100
+machine_type   = "e2-standard-2"
+worker_machine_type = "c4-highmem-8"
+worker_node_count = 1
+worker_disk_type = "hyperdisk-balanced"

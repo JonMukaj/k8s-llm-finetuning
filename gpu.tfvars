@@ -1,0 +1,15 @@
+project_id     = ""
+cluster_name   = ""
+region         = "us-east1"
+zone           = "us-east1-d"
+environment    = "production"
+node_count     = 2
+min_node_count = 2
+max_node_count = 2
+disk_size_gb   = 100
+machine_type   = "e2-standard-2"
+use_gpu        = true
+worker_machine_type = "g2-standard-8"
+gpu_type    = "nvidia-l4"
+worker_node_count = 1
+worker_disk_type = "pd-ssd"
